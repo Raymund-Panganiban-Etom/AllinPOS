@@ -67,5 +67,3 @@ From the project root directory on Windows (PowerShell):
 ```powershell
 .\gradlew.bat assembleDebug
 .\gradlew.bat testDebugUnitTest
-
-
