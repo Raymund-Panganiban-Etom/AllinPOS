@@ -47,14 +47,12 @@ The project is **incomplete** relative to full production retail and hospitality
 
 ---
 ## UI
-<img width="720" height="1600" alt="AllinPOS5" src="https://github.com/user-attachments/assets/9bc4090a-da6f-413c-bbcc-c3430c004022" />
-<img width="720" height="1600" alt="AllinPOS6" src="https://github.com/user-attachments/assets/6489ade1-f3f1-4b97-9f21-a4717af953e7" />
-<img width="720" height="1600" alt="AllinPOS7" src="https://github.com/user-attachments/assets/958c4bf2-4f35-4d76-93fd-05238025cea0" />
-<img width="720" height="1600" alt="AllinPOS0" src="https://github.com/user-attachments/assets/92a1517a-0544-4d72-b47e-bd7019fbe8fb" />
-<img width="720" height="1600" alt="AllinPOS1" src="https://github.com/user-attachments/assets/3fe688db-f556-413a-b0f0-d281e755eedb" />
-<img width="720" height="1600" alt="AllinPOS2" src="https://github.com/user-attachments/assets/0b299f22-2baa-40e9-b032-d6930601ab89" />
-<img width="720" height="1600" alt="AllinPOS3" src="https://github.com/user-attachments/assets/ce02ee20-44bb-4bd8-9e23-56057855a785" />
-<img width="720" height="1600" alt="AllinPOS4" src="https://github.com/user-attachments/assets/f1757b55-e6b5-4c77-b399-dbd7ca942906" />
+## Screenshots
+
+| | | | |
+| :---: | :---: | :---: | :---: |
+| <img width="200" alt="AllinPOS0" src="https://github.com/user-attachments/assets/92a1517a-0544-4d72-b47e-bd7019fbe8fb" /> | <img width="200" alt="AllinPOS1" src="https://github.com/user-attachments/assets/3fe688db-f556-413a-b0f0-d281e755eedb" /> | <img width="200" alt="AllinPOS2" src="https://github.com/user-attachments/assets/0b299f22-2baa-40e9-b032-d6930601ab89" /> | <img width="200" alt="AllinPOS3" src="https://github.com/user-attachments/assets/ce02ee20-44bb-4bd8-9e23-56057855a785" /> |
+| <img width="200" alt="AllinPOS4" src="https://github.com/user-attachments/assets/f1757b55-e6b5-4c77-b399-dbd7ca942906" /> | <img width="200" alt="AllinPOS5" src="https://github.com/user-attachments/assets/9bc4090a-da6f-413c-bbcc-c3430c004022" /> | <img width="200" alt="AllinPOS6" src="https://github.com/user-attachments/assets/6489ade1-f3f1-4b97-9f21-a4717af953e7" /> | <img width="200" alt="AllinPOS7" src="https://github.com/user-attachments/assets/958c4bf2-4f35-4d76-93fd-05238025cea0" /> |
 ## Getting Started
 
 ### Prerequisites
