@@ -5,7 +5,7 @@
 ![Room](https://img.shields.io/badge/Room%20DB-3DDC84?style=flat&logo=android&logoColor=white)
 ![Android API 35](https://img.shields.io/badge/Android%20SDK-API%2035-3DDC84?style=flat&logo=android&logoColor=white)
 
-**AllinPOS** is an offline-first Android Point-of-Sale (POS) application built with Kotlin, Jetpack Compose, Room, and Gradle Kotlin DSL. 
+**AllinPOS** is an offline-first Android Point-of-Sale (POS) application built with Kotlin, Jetpack Compose, Room, and Gradle Kotlin DSL...
 
 > [!NOTE]
 > **Project Status:** This repository currently houses a **functional starter prototype**, not a complete production-ready POS system.
